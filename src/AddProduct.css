@@ -1,0 +1,52 @@
+.add-product-container {
+  min-height: 100vh;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.add-product-form {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.add-product-form h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e1e2f;
+}
+
+
+.add-product-form input,
+.add-product-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+.add-product-form input[type="file"] {
+  border: none;
+}
+
+.add-product-form button {
+  width: 100%;
+  padding: 10px;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-product-form button:hover {
+  background-color: #333;
+}
